@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+            color: white;
+            margin: 0;
+            padding: 0;
+            background-color: #ffffff;
+        }
+
+        .allBoxes {
+            display: flex;
+            flex-direction: column;
+            gap: 1em;
+            padding: 1em;
+        }
+
+        .header {
+            background-color: #1e90ff;
+            padding-left: 50px;
+            padding-top: 1em;
+            padding-bottom: 1em;
+            border-radius: 0.5em;
+            width: 48em;
+        }
+
+        .footer {
+            background-color: #1d44b8;
+            padding-left: 50px;
+            padding-top: 1em;
+            padding-bottom: 1em;
+            border-radius: 0.5em;
+            width: 50em;
+        }
+
+        .content {
+            display: flex;
+            gap: 1em;
+        }
+
+        .main {
+            background-color: #2f8d59;
+            width: 35em;
+            min-height: 50em;
+            border-radius: 0.5em;
+            padding-left: 50px;
+            padding-top: 2em;
+            padding-bottom: 1em;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1em;
+        }
+
+        .sideBar {
+            background-color: rgb(255, 102, 0);
+            width: 15em;
+            min-height: 50em;
+            border-radius: 0.5em;
+            padding-left: 50px;
+            padding-top: 2em;
+            padding-bottom: 1em;
+        }
+
+        .boxes {
+            background-color: green;
+            border-radius: 0.5em;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 100px;
+            height: 100px;
+        }
+
+      
+    </style>
+</head>
+
+<body>
+    <div class="allBoxes">
+        <div class="header">header</div>
+        <div class="content">
+            <div class="main">main
+
+                <div class="boxes">item</div>
+                <div class="boxes">item</div>
+                <div class="boxes">item</div>
+                <div class="boxes">item</div>
+                <div class="boxes">item</div>
+                <div class="boxes">item</div>
+                <div class="boxes">item</div>
+                <div class="boxes">item</div>
+                <div class="boxes">item</div>
+                <div class="boxes">item</div>
+                <div class="boxes">item</div>
+                <div class="boxes">item</div>
+                <div class="boxes">item</div>
+                <div class="boxes">item</div>
+            </div>
+            <div class="sideBar">sidebar</div>
+        </div>
+        <div class="footer">footer</div>
+    </div>
+</body>
+
+</html>
